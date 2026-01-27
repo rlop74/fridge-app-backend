@@ -1,0 +1,58 @@
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+
+# --------------------
+# Virtual environments
+# --------------------
+env/
+venv/
+.venv/
+
+# --------------------
+# Django
+# --------------------
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+
+# --------------------
+# Environment variables / secrets
+# --------------------
+.env
+.env.*
+!.env.example
+
+# --------------------
+# Migrations (KEEP these)
+# --------------------
+# Do NOT ignore migrations
+
+# --------------------
+# OS / Editor
+# --------------------
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# --------------------
+# Test / coverage
+# --------------------
+.coverage
+htmlcov/
+.pytest_cache/
+
+# --------------------
+# Build / deploy artifacts
+# --------------------
+dist/
+build/
